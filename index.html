@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Banco de hidrodinámica · Shark Sim</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="web/style.css">
+    <script type="module" src="web/lab.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="project">Shark Sim</p>
+        <h1>Banco de hidrodinámica</h1>
+        <p>Ensayos de cuerpo sumergido y propulsión articulada con parámetros sintéticos.</p>
+      </header>
+
+      <section aria-labelledby="scenario-title">
+        <h2 id="scenario-title">Escenario</h2>
+        <label for="scenario">Condición de prueba</label>
+        <select id="scenario" aria-describedby="description"></select>
+        <p id="description"></p>
+        <dl id="summary" aria-live="polite">
+          <div><dt>Densidad inicial del agua</dt><dd id="density"></dd></div>
+          <div><dt>Rapidez final</dt><dd id="velocity"></dd></div>
+          <div><dt>Desplazamiento vertical final</dt><dd id="height"></dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="trace-title">
+        <h2 id="trace-title">Trayectoria</h2>
+        <div class="trace" tabindex="0" role="region" aria-labelledby="trace-title">
+          <table>
+            <caption>12 segundos, con una muestra cada 0,5 s. El eje vertical positivo apunta hacia arriba.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tiempo (s)</th>
+                <th scope="col">Longitudinal (m)</th>
+                <th scope="col">Vertical (m)</th>
+                <th scope="col">Lateral (m)</th>
+                <th scope="col">Vel. long. (m/s)</th>
+                <th scope="col">Vel. vert. (m/s)</th>
+                <th scope="col">Vel. lat. (m/s)</th>
+              </tr>
+            </thead>
+            <tbody id="samples"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
